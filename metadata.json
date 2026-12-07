@@ -1,0 +1,23 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Home Assistant Plasmoid Contributors"
+            }
+        ],
+        "Category": "Utilities",
+        "Description": "Control Home Assistant entities with toggles and sliders from your desktop or System Tray",
+        "EnabledByDefault": true,
+        "Icon": "go-home",
+        "Id": "org.kde.plasma.homeassistant",
+        "License": "MIT",
+        "Name": "Home Assistant",
+        "Version": "1.0.0"
+    },
+    "X-Plasma-API": "declarativeappletscript",
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-MainScript": "ui/main.qml",
+    "X-Plasma-NotificationArea": "true",
+    "X-Plasma-NotificationAreaCategory": "ApplicationStatus"
+}
